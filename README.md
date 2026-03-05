@@ -187,4 +187,3 @@ Currently in active deployment at **Mindcraft Robotics Center, Tangier, Morocco*
 ## Author
 
 **Farah El Ghemary** — Lead Robotics Mentor, Mindcraft Center  
-[Your website] · [LinkedIn] · [Email]
